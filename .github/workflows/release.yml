@@ -1,0 +1,25 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package plugin
+        run: |
+          mkdir -p dist/ChatLog
+          cp init.lua info.json LICENSE README.md icon.png dist/ChatLog/
+          cd dist
+          zip -r "ChatLog-$GITHUB_REF_NAME.zip" ChatLog
+          tar -czf "ChatLog-$GITHUB_REF_NAME.tar.gz" ChatLog
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/*.zip dist/*.tar.gz --title "$GITHUB_REF_NAME" --generate-notes

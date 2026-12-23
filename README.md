@@ -4,7 +4,10 @@ Chatterino plugin that opens a chat log page for a user in your browser.
 
 ## Install
 
-1. Clone into your Chatterino plugin folder as `ChatLog`:
+Download the zip or tarball from the [latest release](https://github.com/natiT/chatterino-chatlog/releases/latest)
+and extract it into your Chatterino plugin folder, or clone the repository:
+
+1. Clone into your Chatterino plugin folder as `ChatLog` (skip if you downloaded a release):
    `git clone https://github.com/natiT/chatterino-chatlog ChatLog`
 2. Enable it in Settings → Plugins.
 
