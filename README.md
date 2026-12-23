@@ -65,7 +65,7 @@ The button shows up in moderation mode, in channels you moderate.
 | Problem | Fix |
 | --- | --- |
 | `Set a URL first` | No URL is saved yet, see [Set your URL](#set-your-url-once). |
-| `No user ID: ... has no message here.` | Your URL uses `{userid}` and the user has no message in this view. Use `{user.name}` if your logger supports usernames. |
+| `No user ID: ... has no message here.` | Your URL uses `{userid}` and the user has no message in this view. Use `{user}` if your logger supports usernames. |
 | The right-click entry does nothing | The Command column is probably empty. It must contain `/chatlog {user.name}`. |
 
 ## License
