@@ -13,6 +13,9 @@ Chatterino plugin that opens a chat log page for a user in your browser.
 - `/chatlog-url https://example.com/search?username={user}` sets your URL.
 - `/chatlog <user>` opens it.
 
+The URL above is only an example. Replace it with the address of the chat logger you use,
+in whatever format it expects, with `{user}` where the username goes.
+
 For a right-click entry on messages, add a command in Settings → Commands with
 trigger `ChatLog`, command `/chatlog {user.name}` and "Show in Message Menu" checked.
 
