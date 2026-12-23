@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Chatterino/chatterino2/master/docs/plugin-info.schema.json",
+  "name": "ChatLog",
+  "description": "/chatlog <user> opens the user's messages in the browser.",
+  "authors": ["natit"],
+  "homepage": "https://github.com/natiT/chatterino-chatlog",
+  "version": "0.1.0",
+  "license": "MIT",
+  "permissions": [
+    { "type": "FilesystemRead" },
+    { "type": "FilesystemWrite" }
+  ]
+}
