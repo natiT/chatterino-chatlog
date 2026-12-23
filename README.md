@@ -16,6 +16,9 @@ Chatterino plugin that opens a chat log page for a user in your browser.
 For a right-click entry on messages, add a command in Settings → Commands with
 trigger `ChatLog`, command `/chatlog {user.name}` and "Show in Message Menu" checked.
 
+You can also add it as a moderation button: Settings → Moderation → Moderation buttons,
+add the action `/chatlog {user.name}`. The button shows up in moderation mode, in channels you moderate.
+
 ## License
 
 MIT
