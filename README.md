@@ -10,7 +10,8 @@ Chatterino plugin that opens a chat log page for a user in your browser.
 
 ## Usage
 
-- `/chatlog-url https://example.com/search?username={user}` sets your URL.
+- `/chatlog-url https://example.com/search?username={user}` sets your URL using the username.
+- `/chatlog-url https://example.com/search?username={userid}` sets your URL using the Twitch user ID.
 - `/chatlog <user>` opens it.
 
 The URL above is only an example. Replace it with the address of the chat logger you use,
