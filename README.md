@@ -2,6 +2,8 @@
 
 Chatterino plugin that opens a chat log page for a user in your browser.
 
+Tested on Chatterino 7TV 2.5.6 DEBUG (commit e4c3787f2 modified).
+
 ## Install
 
 Download the zip or tarball from the [latest release](https://github.com/natiT/chatterino-chatlog/releases/latest)
