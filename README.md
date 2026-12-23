@@ -13,6 +13,12 @@ and extract it into your Chatterino plugin folder, or clone the repository:
    `git clone https://github.com/natiT/chatterino-chatlog ChatLog`
 2. Enable it in Settings → Plugins.
 
+The plugin folder must end up at:
+
+- Linux: `~/.local/share/chatterino/Plugins/ChatLog`
+- Windows: `%APPDATA%\Chatterino2\Plugins\ChatLog`
+- macOS: `~/Library/Application Support/chatterino/Plugins/ChatLog`
+
 ## Usage
 
 - `/chatlog-url https://example.com/search?username={user}` sets your URL using the username.
